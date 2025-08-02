@@ -1,0 +1,36 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: inherit;
+    padding: 20px;
+    gap: 30px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.img {
+    background-color: white;
+    min-width: 250px;
+    min-height: 250px;
+    border: 2px solid white;
+    max-width: 350px;
+    max-height: 350px;
+    border-radius: 10%;
+
+    .image {
+        min-width: inherit;
+        min-height: inherit;
+        border-radius: inherit;
+        object-fit: cover;
+        aspect-ratio: 1/1;
+        padding: 10px;
+        max-height: 350px;
+    }
+}
+
+.heading, .desc {
+    min-width: 250px;
+    max-width: 400px;
+}

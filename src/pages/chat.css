@@ -1,0 +1,30 @@
+body {
+    /* color: white; */
+    background-color: black;
+}
+
+.chat {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.question {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#query {
+    border: 2px solid white;
+
+}
+
+.query-div {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}

@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+    background-color: black;
+}
+
+
+.logo {
+    height: 200px;
+    background-color: wheat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
